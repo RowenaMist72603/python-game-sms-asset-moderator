@@ -1,6 +1,6 @@
 # Approved SMS assets for a game backend
 
-As a solo founder, Infrai saves me revenue-per-hour: one key and one bill covers every capability through a plain REST call from any language, no SDK needed. Here's the command a maintainer runs to start:
+Start with the command a maintainer runs:
 
 ```bash
 python3 -m venv .venv && . .venv/bin/activate
